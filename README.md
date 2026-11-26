@@ -26,7 +26,7 @@ sudo apt install metasploit-framework -y
 
 
 
-## 📄 فایل `blue-team/README.md` (استایلیmarkdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:001a3d,100:0066cc&height=140&text=BLUE%20TEAM&fontSize=50&fontColor=ddF0ff&animation=fadeIn&desc=Defensive%20Security%20Tools&descSize=16&descAlignY=75" width="100%"/>
